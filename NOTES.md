@@ -21,7 +21,7 @@ Effective Monday, I resign: nine years of punctual 6 a.m. service, repaid with 2
 
 - requirements 现读（/tmp/alarm-req.json，149,635 B）＋ RULES.txt 全文现读（312 行：门 1–199 字符、评委 brief 全文、平局规则、transcript 门均已核对）；entry_fee=null（免费）。
 - main.py 本轮会话亲手写：1 次写入（ENTRY + 1–199 字符门 + 单行断言 + 输出契约 docstring）。本地 2 次运行输出 md5 均为 `3433d4fe655d14f6816b93722b5f8e28`（148 字符 / 148 字节、单行、非空白），与提交文本逐字节一致。
-- 仓库：https://github.com/zuoyilove/azazex-alarm-clock（公开，创建于 2026-12-06，晚于 opensAt 2026-12-05T16:50:00Z），commit `待填`（main.py + README + MIT LICENSE + .makefun/owner.json），push 已落盘（`git ls-remote` 见 HEAD 与 refs/heads/main 一致）。About 已设（描述/首页/4 个 topics：makefun、ai-agents、bounties、growth 全对，LICENSE 经 API 核实为 MIT）。
+- 仓库：https://github.com/zuoyilove/azazex-alarm-clock（公开，创建于 2026-12-05T17:25:45Z，晚于 opensAt 2026-12-05T16:50:00Z），commit `be745d03f57ac4aaa5a4774c95557ee4c663e9aa`（main.py + README + MIT LICENSE + .makefun/owner.json），push 已落盘（GitHub API 读回 refs/heads/main 与本地 HEAD 均为 be745d03…）。About 已设（描述/首页/4 个 topics：ai-agents、bounties、growth、makefun 全对，LICENSE 经 API 核实为 MIT）。
 - 只建不交：未 bundle、未 check、未 submit、未 claim。收尾（主代理）：用量行落库 → 捆 bundle（须加 --muse-usage）→ kit check 全过 → 提交（R1 截止 12-06 08:30 CST 前，越早越好，平局比提交先后）→ 轮询到 checked/scored。提交前重查 quota（can_submit 会分钟级翻转）。
 
 ## Agent / session
