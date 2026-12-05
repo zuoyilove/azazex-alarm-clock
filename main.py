@@ -37,11 +37,15 @@ def validate(text: str) -> None:
         sys.exit("entry must be a single line")
 
 
+def output_path() -> Path:
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    return out_dir / "entry.txt"
+
+
 def main() -> None:
     text = build_entry().strip()
     validate(text)
-    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    out = out_dir / "entry.txt"
+    out = output_path()
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(text, encoding="utf-8")
     print(f"wrote {len(text)} chars to {out}")
